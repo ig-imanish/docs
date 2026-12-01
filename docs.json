@@ -11,9 +11,9 @@
     "dark": "/images/favicon.ico"
   },
   "colors": {
-    "primary": "#CF5A32",
-    "light": "#CF5A32",
-    "dark": "#CF5A32"
+    "primary": "#4169F5",
+    "light": "#8AA5FF",
+    "dark": "#3457E8"
   },
   "navigation": {
     "tabs": [
@@ -72,5 +72,11 @@
         ]
       }
     ]
+  },
+  "background": {
+    "image": "/images/datasite-hero-background.jpg",
+    "color": {
+      "dark": "#111110"
+    }
   }
 }
