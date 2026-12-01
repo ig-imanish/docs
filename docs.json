@@ -3,10 +3,13 @@
   "name": "Datasite",
   "theme": "luma",
   "logo": {
-    "light": "/logo/datasite-wordmark.svg",
-    "dark": "/logo/datasite-wordmark.svg"
+    "light": "/images/datasite_large.png",
+    "dark": "/images/datasite_large.png"
   },
-  "favicon": "/logo/favicon.svg",
+  "favicon": {
+    "light": "/images/favicon.ico",
+    "dark": "/images/favicon.ico"
+  },
   "colors": {
     "primary": "#CF5A32",
     "light": "#CF5A32",
