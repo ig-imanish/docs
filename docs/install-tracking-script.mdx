@@ -1,11 +1,11 @@
----
-title: "Install the Datasite tracking script"
+﻿---
+title: "Install the DataSite tracking script"
 sidebarTitle: "Installation"
-description: "Install the Datasite tracker in HTML, Next.js, React, or Vue, configure collection options, and add recording for replay and heatmaps."
-keywords: ["Datasite tracker", "Next.js analytics", "React analytics", "Vue analytics"]
+description: "Install the DataSite tracker in HTML, Next.js, React, or Vue, configure collection options, and add recording for replay and heatmaps."
+keywords: ["DataSite tracker", "Next.js analytics", "React analytics", "Vue analytics"]
 ---
 
-Install the Datasite tracking script once in your site's shared document head or root layout. Use the exact script URL and website ID shown on **Settings → Setup**.
+Install the DataSite tracking script once in your site's shared document head or root layout. Use the exact script URL and website ID shown on **Settings → Setup**.
 
 ## HTML
 
@@ -42,7 +42,7 @@ Load the script once in the root application component:
 ```tsx
 import { useEffect } from 'react';
 
-export function DatasiteAnalytics() {
+export function DataSiteAnalytics() {
   useEffect(() => {
     const script = document.createElement('script');
     script.src = 'https://app.datasite.sh/script.js';
@@ -82,7 +82,7 @@ onUnmounted(() => script.remove());
 | Attribute | Use | Default |
 | --- | --- | --- |
 | `data-website-id` | Identifies the website | Required |
-| `data-host-url` | Sends collection requests to another Datasite host | Script origin |
+| `data-host-url` | Sends collection requests to another DataSite host | Script origin |
 | `data-auto-track="false"` | Disables automatic page views | Automatic tracking on |
 | `data-performance="true"` | Collects Web Vitals | Off |
 | `data-do-not-track="true"` | Honors the browser Do Not Track signal | Off |
